@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galeria - Quinta da Harmonia</title>
+    <link rel="stylesheet" href="serviços.css">
+</head>
+<body>
+
+<div id="page-container">
+
+    <!-- Cabeçalho -->
+    <header class="header-topo">
+        <div class="logocima">
+            <img src="download.jpg" alt="Logo" class="logo-top">
+        </div>
+
+        <div class="barrapesquisa">
+            <nav class="navbar">
+                <ul>
+                    <li><a href="sobrenos.html">Sobre Nós</a></li>
+                    <li><a href="serviços.html"class="active">Galeria</a></li>
+                    <li><a href="Contactos.html">Contactos</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo - Galeria Dinâmica -->
+    <div class="gallery-container">
+
+        <div class="gallery-row">
+            <button class="scroll-btn left">&#10094;</button>
+            <div class="gallery-track">
+                <div class="grid-item"><img src="img-2629_6_144963-162651292857897.jpg" alt="img1"></div>
+                <div class="grid-item"><img src="foto2 (2).jpg" alt="img2"></div>
+                <div class="grid-item"><img src="nome3.jpg" alt="img3"></div>
+                <div class="grid-item"><img src="nome2 (1).jpg" alt="img4"></div>
+            </div>
+            <button class="scroll-btn right">&#10095;</button>
+        </div>
+
+        <div class="gallery-row">
+            <button class="scroll-btn left">&#10094;</button>
+            <div class="gallery-track">
+                <div class="grid-item"><img src="nome4_Nero_AI_Image_Upscaler_Photo_Face.jpeg" alt="img5"></div>
+                <div class="grid-item"><img src="nome5_Nero_AI_Image_Upscaler_Photo_Face.jpeg" alt="img6"></div>
+                <div class="grid-item"><img src="nome6.jpg" alt="img7"></div>
+                <div class="grid-item"><img src="fotomesa.png" alt="img8"></div>
+            </div>
+            <button class="scroll-btn right">&#10095;</button>
+        </div>
+
+    </div>
+    
+    <!-- Rodapé -->
+    <footer class="backgroundbaixo">
+        <p>©2025 Quinta da Harmonia. Todos os direitos reservados.</p>
+    </footer>
+
+</div>
+
+<script>
+    // Script para botões de scroll horizontal
+    document.querySelectorAll('.gallery-row').forEach(row => {
+        const track = row.querySelector('.gallery-track');
+        const leftBtn = row.querySelector('.scroll-btn.left');
+        const rightBtn = row.querySelector('.scroll-btn.right');
+
+        leftBtn.addEventListener('click', () => {
+            track.scrollBy({ left: -track.children[0].offsetWidth - 10, behavior: 'smooth' });
+        });
+
+        rightBtn.addEventListener('click', () => {
+            track.scrollBy({ left: track.children[0].offsetWidth + 10, behavior: 'smooth' });
+        });
+    });
+</script>
+
+</body>
+</html>

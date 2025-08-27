@@ -1,0 +1,412 @@
+/* --- FONTS --- */
+@font-face {
+    font-family:'Inter';
+    src: url(Fonts/Inter-VariableFont_opsz,wght.ttf);
+}
+@font-face {
+    font-family: 'Italiana';
+    src: url(Fonts/Italiana-Regular.ttf);
+}
+
+/* --- RESET --- */
+html, body {
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+    height: 100%;
+    font-family: "Inter", sans-serif;
+}
+
+/* --- CONTAINER --- */
+#page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* --- MAIN --- */
+main {
+    flex: 1;
+}
+
+/* --- BOTÃO --- */
+.botao {
+    width: 253px;
+    height: 55px;
+    background-color: #A58E64;
+    color: #fff;
+    border: none;
+    border-radius: 0px;
+    font-family: "Inter", sans-serif;
+    font-weight: bold;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin: 50px;
+}
+.botao:hover {
+    background-color: #8c704f;
+}
+
+/* --- HEADER --- */
+.header-topo {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* logo à esquerda */
+    padding: 10px 20px; /* espaçamento lateral consistente */
+    background-color: #fff;
+    position: relative;
+}
+
+/* Linha abaixo do header */
+.header-topo::after {
+    content: "";
+    display: block;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    bottom: 0;
+    width: calc(100% - 0px);
+    height: 1px;
+    background-color: #A58E64;
+}
+
+/* Logo */
+.logo-top {
+    max-width: 150px;
+    height: auto;
+}
+/* Menu centralizado usando margin auto */
+.navbar {
+    margin: 0 auto; /* centraliza horizontalmente */
+}
+/* Menu central */
+.barrapesquisa {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+.navbar ul {
+    list-style: none;
+    display: flex;
+    gap: 50px;
+    margin: 0;
+    padding: 0;
+}
+.navbar a {
+    color: #000000;
+    font-size: 22px;
+    font-weight: 250;
+    text-decoration: none;
+    margin:5vw;
+    white-space: nowrap; /* evita quebra de texto */
+    transition: color 0.3s ease;
+}
+.navbar a:hover {
+    color: #A58E64;
+}
+.navbar a.active {
+    text-decoration: underline;
+    color: #A58E64;
+}
+
+/* --- FOTO --- */
+.foto {
+    background-image: url('Captura de ecrã 2025-08-20 202432.png');
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    max-width: 100vw;
+    height: 100%;
+    max-height: 900px;
+    min-height: 40vh;
+}
+
+/* --- TEXTO --- */
+.texto {
+    text-align: center;
+    padding: 63px 20px;
+    width: 100%;
+    max-width: 1480px;
+    margin: 0 auto;
+    font-weight: 250;
+    font-size: clamp(14px, 2vw, 16px);
+    line-height: 1.6;
+    color: #000;
+}
+.texto h1 {
+    color: #A58E64;
+    font-family: "Italiana", sans-serif;
+    margin-bottom: 20px;
+    font-weight: 300;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.texto h1::before,
+.texto h1::after {
+    content: "";
+    display: inline-block;
+    height: 2px;
+    width: 200px;
+    border-bottom: 1px solid #A68F65;
+    margin: 0 30px;
+}
+
+/* --- CONTACTOS GRID --- */
+.contactos-title {
+    color: #A58E64;
+    font-family: "Italiana", sans-serif;
+    text-align: center;
+    font-size: 64px;
+    font-weight: 100;
+    margin-bottom: 40px;
+}
+
+.contactos-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 191px;
+    padding: 30px 100px;
+    justify-items: center;
+    align-items: start;
+}
+
+/* GRID ITEM (MAPA) */
+.grid-item {
+    width: 822px;
+    height: 319px;
+}
+
+/* MAPA CENTRALIZADO */
+.map-container {
+    width: 100%;
+    max-width: 822px;
+    aspect-ratio: 822/319;
+    
+    align-self: center;
+}
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* --- FOOTER --- */
+.backgroundbaixo {
+    background-color: #a68f65;
+    height: 332px;
+    padding: 30px 100px 20px 100px;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    align-items: center;
+    margin-top: auto;
+    position: relative;
+}
+
+/* Logo + info à esquerda */
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+}
+.logo-footer {
+    width: 100%;
+    max-width: 376px;
+    height: 100%;
+    max-height: 147px;
+    margin: 0;
+}
+
+/* Contactos dentro do rodapé */
+.titulo-contactos {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    color: #fff;
+    gap: 8px;
+}
+.titulo-contactos h2 {
+    font-size: 36px;
+    margin: 0 0 10px 0;
+    color: #fff;
+    text-align: center;
+    font-family: "Italiana", sans-serif;
+    font-weight: 250;
+}
+.titulo-contactos span {
+    font-size: 15px;
+    color: #fffffffa;
+    text-align: center;
+    font-family: "Inter", sans-serif;
+}
+
+/* Linha branca abaixo do footer */
+.backgroundbaixo::after {
+    content: "";
+    display: block;
+    position: absolute;
+    bottom: 63px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 200px);
+    height: 1px;
+    background-color: #fff;
+}
+
+/* Footer text */
+.footer-left p {
+    margin: 0;
+    color: #fff;
+    font-size: 15px;
+    font-family: "Inter", sans-serif;
+    bottom: 32px;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    width: calc(100% - 200px);
+}
+
+/* --- LINKS CONTACTOS --- */
+.contact-info a {
+    display: block;
+    color: #000;
+    font-family: "Inter", sans-serif;
+    font-weight: 250;
+    font-size: 16px;
+    text-decoration: none;
+    margin: 8px 0;
+    transition: color 0.3s ease;
+}
+.contact-info a:hover {
+    color: #d9c8a4;
+}
+.formulario-contato {
+    margin-top: 40px;
+    padding: 30px;
+    background-color: #f5f5f5;
+    border-radius: 10px;
+    max-width: 1360px;       /* largura máxima do formulário */
+    width: 100%;             /* ocupa 100% até o máximo */
+    margin-left: auto;
+    margin-right: auto;      /* centraliza */
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    box-sizing: border-box;
+}
+
+.formulario-contato h3 {
+    font-family: "Italiana", sans-serif;
+    color: #A58E64;
+    font-weight: 300;
+    text-align: center;
+    margin-bottom: 20px;
+    font-size: 24px;
+}
+
+.formulario-contato form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario-contato input {
+    width: 100%;             /* ocupa toda largura do formulário */
+    height: 56px;            /* altura padrão */
+    padding: 10px;
+    font-size: 16px;
+    border: 1px solid #A58E64;
+    border-radius: 5px;
+    font-family: "Inter", sans-serif;
+    box-sizing: border-box;  /* inclui padding na largura */
+}
+.formulario-contato input::placeholder {
+    color: #A58E64;              /* texto do placeholder dourado */
+    opacity: 1;                  /* garante que a cor apareça no Chrome */
+}
+/* Caixa de texto específica */
+.formulario-contato input[name="texto"] {
+    height: 228px;
+}
+
+/* Responsividade: telas menores */
+@media (max-width: 1400px) {
+    .formulario-contato input {
+        width: 90%;          /* ocupa 90% da tela */
+    }
+}
+
+@media (max-width: 768px) {
+    .formulario-contato input {
+        width: 100%;
+    }
+    .formulario-contato input[name="texto"] {
+        height: 150px;       /* reduz altura do campo de texto */
+    }
+}
+
+.formulario-contato button {
+    width: 116px;
+    height: 55px;
+    align-self: flex-end;     /* alinha à direita */
+    background-color: #A58E64;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+    transition: background-color 0.3s ease;
+}
+
+.formulario-contato button:hover {
+    background-color: #8c704f;
+}
+
+/* --- RESPONSIVIDADE --- */
+@media (max-width: 768px) {
+    .header-topo {
+        flex-direction: column;
+        align-items: center;
+        gap: 10px;
+        padding: 10px 20px;
+    }
+    .navbar ul {
+        flex-direction: column;
+        gap: 15px;
+        align-items: center;
+    }
+    .navbar a {
+        font-size: 18px;
+    }
+    .logo-top {
+        max-width: 120px;
+    }
+}
+@media (max-width: 600px) {
+    .backgroundbaixo {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-left {
+        align-items: center;
+    }
+}
+/* Ajustes para telas menores */
+@media (max-width: 1024px) {
+    .contactos-grid {
+        gap: 30px; /* reduz gap em telas médias */
+    }
+}
+
+@media (max-width: 768px) {
+    .contactos-grid {
+        grid-template-columns: 1fr; /* uma coluna no mobile */
+        gap: 20px;
+    }
+
+    .map-container {
+        max-width: 100%;
+    }
+}
